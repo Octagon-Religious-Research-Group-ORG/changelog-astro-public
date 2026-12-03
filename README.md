@@ -22,7 +22,7 @@ that serve that community.
   previews and proposals, and ORG's Discord.
 - **The library** holds longer write-ups on how the sites are built and how they fit together, and
   [Who built what](https://octagon-religious-research-group-org.github.io/changelog-astro-public/library/who-built-what),
-  the record of each person's work that ORG's pay proposals point to.
+  the record of the work ORG's pay proposals will point to.
 - **The ledger** lists every public change to ORG's code, in plain words, grouped by day and by
   kind and linked to the change itself, for anyone who'd rather not open GitHub. It's gathered from
   the public history of ORG's repositories and refreshed every day.
