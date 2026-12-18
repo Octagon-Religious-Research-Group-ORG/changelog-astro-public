@@ -1,6 +1,6 @@
 # ORG AstroLog
 
-**What changed on the Octagon Religious-Research Group's websites, in plain language.**
+**What changed on ORG's websites, in plain language.**
 
 [Porch](https://octagon-religious-research-group-org.github.io/changelog-astro-public/) ·
 [Changelog](https://octagon-religious-research-group-org.github.io/changelog-astro-public/changelog) ·
